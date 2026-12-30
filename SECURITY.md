@@ -22,4 +22,4 @@ Security fixes are considered for the latest release on `main` and the most rece
 
 ## License
 
-Kraftverk is proprietary (All Rights Reserved). See [LICENSE](LICENSE). Security research against published builds is welcome; redistribution of modified builds is not.
+Kraftverk is MIT-licensed. See [LICENSE](LICENSE). Security research against published builds is welcome.

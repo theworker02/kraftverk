@@ -17,8 +17,8 @@ default-members = ["crates/kraftverk-cli"]
 [workspace.package]
 version = "0.2.2"
 edition = "2021"
-# Custom proprietary SPDX; each publishable crate also sets license-file = "../../LICENSE".
-license = "LicenseRef-Proprietary"
+# Each publishable crate also sets license-file = "../../LICENSE".
+license = "MIT"
 repository = "https://github.com/theworker02/kraftverk"
 homepage = "https://theworker02.github.io/kraftverk/"
 documentation = "https://theworker02.github.io/kraftverk/"

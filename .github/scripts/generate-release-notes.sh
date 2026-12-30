@@ -133,9 +133,9 @@ Exit codes **20–25**. No production \`--force\` bypass.
 
 ## License
 
-**Proprietary — All Rights Reserved.** Copyright © theworker02.
+**MIT License.** Copyright © theworker02.
 
-View/use as published. **No modification or redistribution of modified versions without written permission.**
+Include the copyright and permission notices in copies or substantial portions of the software.
 
 - https://github.com/theworker02/kraftverk/blob/${TAG}/LICENSE
 
