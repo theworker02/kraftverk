@@ -15,7 +15,7 @@
 
 <p align="center">
   <a href="https://github.com/theworker02/kraftverk/actions/workflows/ci.yml"><img src="https://github.com/theworker02/kraftverk/actions/workflows/ci.yml/badge.svg" alt="CI" /></a>
-  <a href="LICENSE"><img src="https://img.shields.io/badge/license-Proprietary-red.svg" alt="License: Proprietary" /></a>
+  <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-red.svg" alt="License: MIT" /></a>
   <a href="https://github.com/theworker02/kraftverk/releases"><img src="https://img.shields.io/github/v/release/theworker02/kraftverk?display_name=tag&sort=semver" alt="Release" /></a>
   <img src="https://img.shields.io/badge/version-0.2.2-0b0e11" alt="Version 0.2.2" />
   <img src="https://img.shields.io/badge/platforms-Windows%20%7C%20Linux%20(x86__64)-0b0e11" alt="Platforms: Windows | Linux x86_64" />
@@ -399,7 +399,7 @@ Install the CLI binary onto your Cargo bin path:
 cargo install --path crates/kraftverk-cli
 ```
 
-Library crates may also be consumed from a git dependency or (when published) crates.io â€” see [License](#license) for proprietary terms.
+Library crates may also be consumed from a git dependency or (when published) crates.io â€” see [License](#license) for MIT terms.
 
 ---
 
@@ -640,14 +640,14 @@ See [docs/roadmap.md](docs/roadmap.md) Â· [CHANGELOG.md](CHANGELOG.md).
 
 ## License
 
-**Source-available proprietary** â€” evaluation under [LICENSE](./LICENSE); commercial / production use via [COMMERCIAL.md](./COMMERCIAL.md). See [LICENSE_TRANSITION_NOTICE.md](./LICENSE_TRANSITION_NOTICE.md) and [NOTICE](./NOTICE).
+**MIT** — commercial and production use are permitted under [LICENSE](./LICENSE). For optional agreements, see [COMMERCIAL.md](./COMMERCIAL.md). See the historical [LICENSE_TRANSITION_NOTICE.md](./LICENSE_TRANSITION_NOTICE.md) and [NOTICE](./NOTICE).
 
 
 ---
 
 ## License & acquisition
 
-This project is **proprietary**. Production use, redistribution, and commercial deployment require a written commercial license or completed acquisition. See [LICENSE](./LICENSE) and [ACQUISITION.md](./ACQUISITION.md). Contact [@theworker02](https://github.com/theworker02).
+The MIT License permits production use, redistribution and commercial deployment. See [LICENSE](./LICENSE) and [ACQUISITION.md](./ACQUISITION.md). Contact [@theworker02](https://github.com/theworker02).
 
 ## Acquisition diligence
 
